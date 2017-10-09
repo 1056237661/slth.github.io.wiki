@@ -1,2 +1,2 @@
 # Welcome to the slth.github.io wiki!
-To create inline spans of code, simply wrap the code in backticks (). `Markdown will turn myFunction` into myFunction.
+![jd](http://cdn2.jianshu.io/assets/web/logo-58fd04f6f0de908401aa561cda6a0688.png)
